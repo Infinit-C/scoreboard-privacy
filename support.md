@@ -1,6 +1,6 @@
 # 고객 지원 (Support)
 
-**농구 점수판 (Basketball Scoreboard)**
+**농구 점수판 (Basketball Scoreboard) · 배드민턴 점수판 (Badminton Scoreboard & Timer)**
 
 ---
 
@@ -24,6 +24,15 @@
 
 **Q. 샷클락을 쓰지 않아요.**
 START 버튼 아래 'SHOT CLOCK ON'을 탭하면 샷클락을 끌 수 있습니다.
+
+**Q. (배드민턴) 점수를 잘못 눌렀어요.**
+위쪽 UNDO 버튼으로 마지막 득점을 되돌릴 수 있습니다.
+
+**Q. (배드민턴) 첫 서브를 상대가 하게 바꾸고 싶어요.**
+경기 첫 득점 전에 서브할 쪽의 'SET AS SERVER'를 탭하세요. 이후 게임은 규칙대로 직전 게임 승자가 먼저 서브합니다.
+
+**Q. (배드민턴) 복식에서 누가 서브할 차례인지도 나오나요?**
+아직은 서브하는 쪽과 서브 코트(오른쪽/왼쪽)만 표시합니다.
 
 **Q. 광고 개인정보 설정을 바꾸고 싶어요.**
 화면 왼쪽 위 방패 아이콘을 탭하면 개인정보처리방침과 (해당 지역의 경우) 광고 개인정보 설정을 확인할 수 있습니다.
@@ -52,6 +61,15 @@ Tap the score or "EDIT SCORE" to enter any score.
 
 **Q. I don't use a shot clock.**
 Tap "SHOT CLOCK ON" under the START button to turn it off.
+
+**Q. (Badminton) I tapped the wrong side.**
+Tap UNDO at the top to remove the last point.
+
+**Q. (Badminton) How do I choose who serves first?**
+Before the first point, tap "SET AS SERVER" on the side that serves. In later games the previous game's winner serves first, as the rules require.
+
+**Q. (Badminton) Does it show which doubles partner serves?**
+Not yet. It shows the serving side and the service court (right or left).
 
 **Q. How do I change my ad privacy settings?**
 Tap the shield icon at the top left to see the Privacy Policy and, where applicable, Ad Privacy Settings.
